@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ConsulTOpen - Career Roadmap</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">
+                    <i class="fa-solid fa-layer-group logo-icon"></i>
+                    <span>ConsulTOpen</span>
+                </div>
+            </div>
+            
+            <nav class="sidebar-nav">
+                <ul class="nav-menu">
+                    <li class="nav-item"><a href="index.html" class="nav-link"><i class="fa-solid fa-house"></i> Dashboard</a></li>
+                    <li class="nav-item active"><a href="roadmap.html" class="nav-link"><i class="fa-solid fa-map"></i> Career Roadmap</a></li>
+                    <li class="nav-item"><a href="#" class="nav-link"><i class="fa-solid fa-calendar-check"></i> Session</a></li>
+                    <li class="nav-item"><a href="#" class="nav-link"><i class="fa-solid fa-leaf"></i> Mental Wellness</a></li>
+                    <li class="nav-item"><a href="#" class="nav-link"><i class="fa-solid fa-store"></i> Consultant Marketplace</a></li>
+                    <li class="nav-item"><a href="#" class="nav-link"><i class="fa-solid fa-robot"></i> ConsulTOpen AI</a></li>
+                </ul>
+
+                <hr class="divider">
+
+                <ul class="nav-menu secondary-menu">
+                    <li class="nav-item"><a href="#" class="nav-link"><i class="fa-regular fa-credit-card"></i> Subscription</a></li>
+                    <li class="nav-item"><a href="#" class="nav-link"><i class="fa-solid fa-wallet"></i> Wallet & Payments</a></li>
+                    <li class="nav-item"><a href="#" class="nav-link"><i class="fa-solid fa-gear"></i> Settings</a></li>
+                    <li class="nav-item"><a href="#" class="nav-link"><i class="fa-solid fa-arrow-right-from-bracket"></i> Logout</a></li>
+                </ul>
+            </nav>
+
+            <div class="user-profile">
+                <img src="assets/avatar.png" alt="Alex Miller" class="avatar">
+                <div class="user-info">
+                    <span class="user-name">Alex Miller</span>
+                    <span class="badge elite">ELITE</span>
+                </div>
+                <button class="more-btn"><i class="fa-solid fa-ellipsis-vertical"></i></button>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="main-header">
+                <div class="search-bar">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="text" placeholder="Search internships, certifications, consultants...">
+                </div>
+                <div class="header-actions">
+                    <button class="notification-btn"><i class="fa-regular fa-bell"></i><span class="notification-dot"></span></button>
+                    <button class="notification-btn"><i class="fa-regular fa-message"></i></button>
+                    <button class="upgrade-btn">Upgrade Plan</button>
+                </div>
+            </header>
+
+            <div class="content-scroll">
+                <div class="page-header mb-4">
+                    <div class="flex-align">
+                        <i class="fa-regular fa-map roadmap-page-icon"></i>
+                        <h1>Sessions</h1>
+                    </div>
+                    <p class="subtitle mt-2">Track your learning milestones and prepare for the PCM stream selection.</p>
+                </div>
+
+                <div class="dashboard-layout">
+                    <!-- LEFT COLUMN: Timeline -->
+                    <div class="left-column">
+                        <div class="timeline-container">
+                            
+                            <!-- Timeline Item 1 (Active/Expanded) -->
+                            <div class="timeline-item">
+                                <div class="timeline-node active"><i class="fa-solid fa-check"></i></div>
+                                <div class="timeline-content active-card">
+                                    <div class="build-basics-header">
+                                        <div>
+                                            <h3>Build Basics</h3>
+                                            <p class="mt-2 text-secondary">You'll built a strong foundation in foundational math and science principles.</p>
+                                        </div>
+                                        <span class="pill-link blue-pill"><i class="fa-solid fa-rotate"></i> In Progress</span>
+                                    </div>
+                                    
+                                    <div class="progress-details mt-4 mb-4">
+                                        <div class="flex-between mb-2">
+                                            <span class="text-sm font-semibold">3 of 6 tasks completed</span>
+                                            <span class="text-sm font-bold text-teal">60%</span>
+                                        </div>
+                                        <div class="skill-bar-bg">
+                                            <div class="skill-bar-fill" style="width: 60%; background-color: #0D9488;"></div>
+                                        </div>
+                                    </div>
+
+                                    <div class="tasks-container">
+                                        <!-- Locked task 1 -->
+                                        <div class="task-row locked">
+                                            <div class="task-info">
+                                                <div class="checkbox-placeholder"></div>
+                                                <div class="task-details">
+                                                    <h5 class="blurred-text">Study Motion and Energy Concepts</h5>
+                                                    <span class="tag blurred-tag">Science</span>
+                                                </div>
+                                            </div>
+                                            <div class="task-status">
+                                                <i class="fa-solid fa-lock"></i> Locked
+                                            </div>
+                                            <button class="start-btn disabled blurred-text">Start</button>
+                                        </div>
+
+                                        <!-- Locked task 2 -->
+                                        <div class="task-row locked">
+                                            <div class="task-info">
+                                                <div class="checkbox-placeholder"></div>
+                                                <div class="task-details">
+                                                    <h5 class="blurred-text">Study Motion and Energy Concepts</h5>
+                                                    <span class="tag blurred-tag">Science</span>
+                                                </div>
+                                            </div>
+                                            <div class="task-status">
+                                                <i class="fa-solid fa-lock"></i> Locked
+                                            </div>
+                                            <button class="start-btn disabled blurred-text">Start</button>
+                                        </div>
+
+                                        <!-- Active task -->
+                                        <div class="task-row active-task-bordered">
+                                            <div class="task-info">
+                                                <label class="custom-checkbox">
+                                                    <input type="checkbox">
+                                                    <span class="checkmark"></span>
+                                                </label>
+                                                <div class="task-details">
+                                                    <h5>Study Motion and Energy Concepts</h5>
+                                                    <span class="tag science">Science</span>
+                                                </div>
+                                            </div>
+                                            <button class="continue-btn-outline">Continue</button>
+                                        </div>
+
+                                        <!-- Completed Task with Score -->
+                                        <div class="task-row completed">
+                                            <div class="task-info">
+                                                <label class="custom-checkbox">
+                                                    <input type="checkbox" checked disabled>
+                                                    <span class="checkmark"></span>
+                                                </label>
+                                                <div class="task-details">
+                                                    <h5>Solve 20 Maths Question Daily</h5>
+                                                    <span class="tag maths">Maths</span>
+                                                </div>
+                                            </div>
+                                            <div class="score-circle">
+                                                <span class="score-val">98%</span>
+                                                <span class="score-lbl">Score</span>
+                                            </div>
+                                        </div>
+
+                                        <!-- Completed Task -->
+                                        <div class="task-row completed">
+                                            <div class="task-info">
+                                                <label class="custom-checkbox">
+                                                    <input type="checkbox" checked disabled>
+                                                    <span class="checkmark"></span>
+                                                </label>
+                                                <div class="task-details">
+                                                    <h5>Watch a Science Concept Video</h5>
+                                                    <span class="tag pink-tag">Video • 10 Mins</span>
+                                                </div>
+                                            </div>
+                                            <button class="completed-btn">Completed</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Timeline Item 2 -->
+                            <div class="timeline-item locked-item">
+                                <div class="timeline-node"><i class="fa-solid fa-lock"></i></div>
+                                <div class="timeline-content card-locked">
+                                    <div class="flex-between">
+                                        <div>
+                                            <h3>Strengthen Concepts</h3>
+                                            <p class="mt-2 text-secondary text-sm">Dive deeper into advanced topics to prepare for your board exams.</p>
+                                        </div>
+                                        <div class="task-status"><i class="fa-solid fa-lock"></i> Locked</div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Timeline Item 3 -->
+                            <div class="timeline-item locked-item">
+                                <div class="timeline-node"><i class="fa-solid fa-lock"></i></div>
+                                <div class="timeline-content card-locked">
+                                    <div class="flex-between">
+                                        <div>
+                                            <h3>Score in Boards</h3>
+                                            <p class="mt-2 text-secondary text-sm">Achieve target scores in preliminary and final board examinations.</p>
+                                        </div>
+                                        <div class="task-status"><i class="fa-solid fa-lock"></i> Locked</div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Timeline Item 4 -->
+                            <div class="timeline-item locked-item">
+                                <div class="timeline-node"><i class="fa-solid fa-lock"></i></div>
+                                <div class="timeline-content card-locked">
+                                    <div class="flex-between">
+                                        <div>
+                                            <h3>PCM Stream Selection</h3>
+                                            <p class="mt-2 text-secondary text-sm">Finalize stream choice based on aptitude and board results.</p>
+                                        </div>
+                                        <div class="task-status"><i class="fa-solid fa-lock"></i> Locked</div>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <!-- RIGHT COLUMN: Progress & Recs -->
+                    <div class="right-column">
+                        
+                        <!-- Journey Progress -->
+                        <div class="card mb-4">
+                            <h3 class="section-title"><i class="fa-solid fa-bullseye" style="color: #F59E0B; margin-right: 8px;"></i> Journey Progress</h3>
+                            
+                            <div class="circular-progress-container">
+                                <div class="circular-progress">
+                                    <div class="inner-circle">
+                                        <span class="percent-text">35%</span>
+                                        <span class="percent-label">Completed</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="progress-stats-row">
+                                <div class="stat-box">
+                                    <h4>3</h4>
+                                    <p>Tasks Done</p>
+                                </div>
+                                <div class="stat-divider"></div>
+                                <div class="stat-box">
+                                    <h4>1</h4>
+                                    <p>Milestones</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Special Recommendation -->
+                        <div class="special-rec-card mb-4">
+                            <h3 class="rec-title"><i class="fa-solid fa-wand-magic-sparkles"></i> Special Recommendation</h3>
+                            
+                            <div class="rec-content">
+                                <h4>Need Help Planning?</h4>
+                                <p>Discuss your current progress and board preparation strategy.</p>
+
+                                <div class="therapist-profile mt-4 mb-4">
+                                    <img src="assets/therapist.png" alt="Mukund Tyagi" class="therapist-img">
+                                    <h5 class="text-primary mt-2">Mukund Tyagi</h5>
+                                    <p>(Academic Planner & Counsellor)</p>
+                                    <div class="rating mt-2">
+                                        <span class="text-secondary text-xs mr-2">Rating</span> <i class="fa-solid fa-star"></i> 4.2
+                                    </div>
+                                </div>
+
+                                <button class="book-session-btn green-btn">Book a Session <i class="fa-solid fa-arrow-right"></i></button>
+                            </div>
+                        </div>
+
+                        <!-- Quick Learning Resources -->
+                        <div class="card">
+                            <h3 class="section-title"><i class="fa-solid fa-book-open" style="color: #D97706; margin-right: 8px;"></i> Quick Learning Resources</h3>
+                            
+                            <div class="resource-list mt-4">
+                                <!-- Resource 1 -->
+                                <a href="#" class="resource-item">
+                                    <div class="resource-icon bg-red-light">
+                                        <i class="fa-brands fa-youtube text-red"></i>
+                                    </div>
+                                    <div class="resource-info">
+                                        <h5>Motion & Energy Explained in 10 Minutes</h5>
+                                        <p>Channel: Khan Academy</p>
+                                    </div>
+                                    <div class="resource-action text-green">
+                                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                    </div>
+                                </a>
+
+                                <!-- Resource 2 -->
+                                <a href="#" class="resource-item">
+                                    <div class="resource-icon bg-red-light">
+                                        <i class="fa-regular fa-file-pdf text-red"></i>
+                                    </div>
+                                    <div class="resource-info">
+                                        <h5>Motion & Energy Pdf</h5>
+                                        <p>NCERT</p>
+                                    </div>
+                                    <div class="resource-action text-orange">
+                                        <i class="fa-solid fa-download"></i>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+</html>

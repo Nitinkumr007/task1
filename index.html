@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ConsulTOpen Dashboard</title>
+    <meta name="description" content="ConsulTOpen Student Dashboard and Career Roadmap">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">
+                    <div class="brand-logo-circle"></div>
+                    <span>ConsulTOpen</span>
+                </div>
+            </div>
+            
+            <nav class="sidebar-nav">
+                <ul class="nav-menu">
+                    <li class="nav-item active"><a href="#" class="nav-link"><i class="fa-solid fa-house"></i> Dashboard</a></li>
+                    <li class="nav-item"><a href="roadmap.html" class="nav-link"><i class="fa-solid fa-map"></i> Career Roadmap</a></li>
+                    <li class="nav-item"><a href="#" class="nav-link"><i class="fa-solid fa-calendar-check"></i> Session</a></li>
+                    <li class="nav-item"><a href="#" class="nav-link"><i class="fa-solid fa-leaf"></i> Mental Wellness</a></li>
+                    <li class="nav-item"><a href="#" class="nav-link"><i class="fa-solid fa-store"></i> Consultant Marketplace</a></li>
+                    <li class="nav-item"><a href="#" class="nav-link"><i class="fa-solid fa-robot"></i> ConsulTOpen AI</a></li>
+                </ul>
+
+                <hr class="divider">
+
+                <ul class="nav-menu secondary-menu">
+                    <li class="nav-item"><a href="#" class="nav-link"><i class="fa-regular fa-credit-card"></i> Subscription</a></li>
+                    <li class="nav-item"><a href="#" class="nav-link"><i class="fa-solid fa-wallet"></i> Wallet & Payments</a></li>
+                    <li class="nav-item"><a href="#" class="nav-link"><i class="fa-solid fa-gear"></i> Settings</a></li>
+                    <li class="nav-item"><a href="#" class="nav-link"><i class="fa-solid fa-arrow-right-from-bracket"></i> Logout</a></li>
+                </ul>
+            </nav>
+
+            <div class="user-profile">
+                <img src="assets/avatar.png" alt="Alex Miller" class="avatar">
+                <div class="user-info">
+                    <span class="user-name">Alex Miller</span>
+                    <span class="badge elite">ELITE</span>
+                </div>
+                <button class="more-btn"><i class="fa-solid fa-ellipsis-vertical"></i></button>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="main-header">
+                <div class="search-bar">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="text" placeholder="Search internships, certifications, consultants...">
+                </div>
+                <div class="header-actions">
+                    <button class="notification-btn"><i class="fa-regular fa-bell"></i><span class="notification-dot"></span></button>
+                    <button class="notification-btn"><i class="fa-regular fa-message"></i></button>
+                    <button class="upgrade-btn">Upgrade Plan</button>
+                </div>
+            </header>
+
+            <div class="content-scroll">
+                <div class="greeting">
+                    <h1>Good morning, Alex! 👋</h1>
+                </div>
+
+                <!-- Quote Section -->
+                <section class="quote-section">
+                    <div class="quote-card">
+                        <p class="quote-text">"The future belongs to those who believe in the beauty of their dreams."</p>
+                        <p class="quote-author">— Eleanor Roosevelt</p>
+                    </div>
+                </section>
+
+                <!-- AI Section -->
+                <section class="ai-section">
+                    <div class="ai-card">
+                        <div class="ai-header">
+                            <div class="brand-logo-circle"></div>
+                            <h2>ConsulTOpen AI</h2>
+                        </div>
+                        <div class="ai-suggestions">
+                            <button class="suggestion-pill">What are the future benefits of choosing PCM in 11th? <i class="fa-solid fa-arrow-trend-up"></i></button>
+                            <button class="suggestion-pill">How to balance board exams and competitive prep? <i class="fa-solid fa-arrow-trend-up"></i></button>
+                        </div>
+                        <div class="ai-input-container">
+                            <input type="text" placeholder="Type your specific question here...">
+                            <button class="send-btn"><i class="fa-solid fa-paper-plane"></i></button>
+                        </div>
+                    </div>
+                </section>
+
+                <div class="dashboard-layout">
+                    <!-- LEFT COLUMN -->
+                    <div class="left-column">
+                        <!-- Today's Focus -->
+                        <section class="focus-section">
+                            <h3 class="section-title"><i class="fa-solid fa-bullseye" style="color: #EC4899; margin-right: 8px;"></i> Today's Focus!</h3>
+                            <div class="card focus-card-body">
+                                <h4>Study Motion and Energy Concepts</h4>
+                                <hr style="border: 0; border-top: 1px dashed var(--border-light); margin: 12px 0;">
+                                <ul class="task-list minimal-list">
+                                    <li>
+                                        <i class="fa-regular fa-circle-check" style="color: #0D9488;"></i>
+                                        <span>Understand speed, velocity, and acceleration</span>
+                                    </li>
+                                    <li>
+                                        <i class="fa-regular fa-clock" style="color: #94A3B8;"></i>
+                                        <span>Solve 5-10 basic numerical problems</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </section>
+
+                        <!-- Career Roadmap -->
+                        <section class="roadmap-section">
+                            <div class="section-header">
+                                <h3 class="section-title"><i class="fa-solid fa-map" style="color: #0D9488; margin-right: 8px;"></i> Career Roadmap</h3>
+                                <a href="#" class="view-all pill-link">View Full Roadmap</a>
+                            </div>
+                            <div class="roadmap-card card">
+                                <div class="roadmap-progress">
+                                    <div class="progress-bar-container">
+                                        <div class="progress-bar" style="width: 25%;"></div>
+                                    </div>
+                                    <div class="progress-labels">
+                                        <div class="milestone active">
+                                            <div class="node"><i class="fa-solid fa-check"></i></div>
+                                            <span>Build Basics</span>
+                                        </div>
+                                        <div class="milestone current">
+                                            <div class="node"><i class="fa-solid fa-lock" style="color: #94A3B8;"></i></div>
+                                            <span>Strengthen Concepts</span>
+                                        </div>
+                                        <div class="milestone">
+                                            <div class="node"><i class="fa-solid fa-lock"></i></div>
+                                            <span>Score in Boards</span>
+                                        </div>
+                                        <div class="milestone">
+                                            <div class="node"><i class="fa-solid fa-lock"></i></div>
+                                            <span>PCM Stream</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="next-milestone-banner">
+                                    <i class="fa-solid fa-bullseye"></i> Next Milestone: Strengthen Concepts
+                                    <span class="banner-percentage">65%</span>
+                                </div>
+                            </div>
+                        </section>
+
+                        <!-- Build Basics Task List -->
+                        <section class="build-basics-section">
+                            <h3 class="section-title"><i class="fa-regular fa-square-check" style="color: #3B82F6; margin-right: 8px;"></i> Build Basics</h3>
+                            
+                            <!-- Locked task 1 -->
+                            <div class="task-row locked">
+                                <div class="task-info">
+                                    <div class="checkbox-placeholder"></div>
+                                    <div class="task-details">
+                                        <h5 class="blurred-text">Gk/Gs</h5>
+                                        <span class="tag blurred-tag">Test</span>
+                                    </div>
+                                </div>
+                                <div class="task-status">
+                                    <i class="fa-solid fa-lock"></i> Locked
+                                </div>
+                                <button class="start-btn disabled">Start</button>
+                            </div>
+
+                            <!-- Locked task 2 -->
+                            <div class="task-row locked">
+                                <div class="task-info">
+                                    <div class="checkbox-placeholder"></div>
+                                    <div class="task-details">
+                                        <h5 class="blurred-text">Practice Algebra Problems Daily</h5>
+                                        <span class="tag blurred-tag">Maths</span>
+                                    </div>
+                                </div>
+                                <div class="task-status">
+                                    <i class="fa-solid fa-lock"></i> Locked
+                                </div>
+                                <button class="start-btn disabled">Start</button>
+                            </div>
+
+                            <!-- Active task -->
+                            <div class="task-row active">
+                                <div class="task-info">
+                                    <label class="custom-checkbox">
+                                        <input type="checkbox">
+                                        <span class="checkmark"></span>
+                                    </label>
+                                    <div class="task-details">
+                                        <h5>Study Motion and Energy Concepts</h5>
+                                        <span class="tag science">Science</span>
+                                    </div>
+                                </div>
+                                <button class="continue-btn">Continue</button>
+                            </div>
+
+                            <!-- Completed Tasks -->
+                            <div class="task-row completed">
+                                <div class="task-info">
+                                    <label class="custom-checkbox">
+                                        <input type="checkbox" checked disabled>
+                                        <span class="checkmark"></span>
+                                    </label>
+                                    <div class="task-details">
+                                        <h5>Solve 20 Maths Question Daily</h5>
+                                        <span class="tag maths">Maths</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="task-row completed">
+                                <div class="task-info">
+                                    <label class="custom-checkbox">
+                                        <input type="checkbox" checked disabled>
+                                        <span class="checkmark"></span>
+                                    </label>
+                                    <div class="task-details">
+                                        <h5>Watch a Science Concept Video</h5>
+                                        <span class="tag exploration">Exploration</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="task-row completed">
+                                <div class="task-info">
+                                    <label class="custom-checkbox">
+                                        <input type="checkbox" checked disabled>
+                                        <span class="checkmark"></span>
+                                    </label>
+                                    <div class="task-details">
+                                        <h5>Follow a Weekly Study Plan</h5>
+                                        <span class="tag pink-tag">Habbit</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+
+                        <!-- Mind Gym -->
+                        <section class="mind-gym-section">
+                            <div class="mind-gym-header">
+                                <h3 class="section-title"><i class="fa-solid fa-heart-pulse" style="color: #F59E0B; margin-right: 8px;"></i> Mind Gym</h3>
+                                <p class="subtitle">Suggests mindfulness and focus activities to keep your mind sharp and calm.</p>
+                            </div>
+                            <div class="mind-gym-grid">
+                                <!-- Card 1 -->
+                                <div class="mind-card blue-bg">
+                                    <div class="mind-card-top">
+                                        <div class="icon-circle"><i class="fa-solid fa-wind"></i></div>
+                                        <div>
+                                            <h5>Breathing Exercises</h5>
+                                            <p>Calm and relax</p>
+                                        </div>
+                                    </div>
+                                    <div class="mind-card-bottom">
+                                        <span><i class="fa-regular fa-clock"></i> 3-5 minutes</span>
+                                        <button class="start-sm-btn">Start <i class="fa-solid fa-chevron-right"></i></button>
+                                    </div>
+                                </div>
+                                <!-- Card 2 -->
+                                <div class="mind-card yellow-bg">
+                                    <div class="mind-card-top">
+                                        <div class="icon-circle"><i class="fa-solid fa-bolt"></i></div>
+                                        <div>
+                                            <h5>Focus Exercises</h5>
+                                            <p>Boost concentration</p>
+                                        </div>
+                                    </div>
+                                    <div class="mind-card-bottom">
+                                        <span><i class="fa-regular fa-clock"></i> 5-10 minutes</span>
+                                        <button class="start-sm-btn">Start <i class="fa-solid fa-chevron-right"></i></button>
+                                    </div>
+                                </div>
+                                <!-- Card 3 -->
+                                <div class="mind-card purple-bg">
+                                    <div class="mind-card-top">
+                                        <div class="icon-circle"><i class="fa-solid fa-spa"></i></div>
+                                        <div>
+                                            <h5>Muscle Relaxation</h5>
+                                            <p>Release body tension</p>
+                                        </div>
+                                    </div>
+                                    <div class="mind-card-bottom">
+                                        <span><i class="fa-regular fa-clock"></i> 25-30 minutes</span>
+                                        <button class="start-sm-btn">Start <i class="fa-solid fa-chevron-right"></i></button>
+                                    </div>
+                                </div>
+                                <!-- Card 4 -->
+                                <div class="mind-card pink-bg">
+                                    <div class="mind-card-top">
+                                        <div class="icon-circle"><i class="fa-solid fa-brain"></i></div>
+                                        <div>
+                                            <h5>Study Focus Reset</h5>
+                                            <p>Sharpen your mind</p>
+                                        </div>
+                                    </div>
+                                    <div class="mind-card-bottom">
+                                        <span><i class="fa-regular fa-clock"></i> 3 minutes</span>
+                                        <button class="start-sm-btn">Start <i class="fa-solid fa-chevron-right"></i></button>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+                    </div>
+
+                    <!-- RIGHT COLUMN -->
+                    <div class="right-column">
+                        <!-- Mascot Section -->
+                        <section class="mascot-section">
+                            <div class="mascot-card card">
+                                <img src="assets/mascot.png" alt="Calm Mascot" class="mascot-img">
+                                <h4>You Are Calm Today</h4>
+                                <p>Staying calm helps you think clearly and make better decisions. Take a deep breath and continue your day with a peaceful mind.</p>
+                            </div>
+                        </section>
+
+                        <!-- Trends Section -->
+                        <section class="trends-section card">
+                            <div class="section-header">
+                                <h3 class="section-title"><i class="fa-solid fa-chart-line" style="color: #EC4899; margin-right: 8px;"></i> Mood & Activity Trends</h3>
+                                <span class="pill-link">This Week</span>
+                            </div>
+                            <p class="subtitle mb-4">Emotional wellbeing & platform engagement based on your daily check-ins.</p>
+                            
+                            <div class="chart-container-faces">
+                                <div class="bar-column">
+                                    <i class="fa-regular fa-face-frown mood-icon" style="color: #C084FC;"></i>
+                                    <div class="bar" style="height: 60%; background-color: #C084FC;"></div>
+                                    <span>Mon</span>
+                                </div>
+                                <div class="bar-column">
+                                    <i class="fa-regular fa-face-smile mood-icon" style="color: #A3E635;"></i>
+                                    <div class="bar" style="height: 40%; background-color: #A3E635;"></div>
+                                    <span>Tue</span>
+                                </div>
+                                <div class="bar-column">
+                                    <i class="fa-regular fa-face-meh mood-icon" style="color: #F472B6;"></i>
+                                    <div class="bar" style="height: 80%; background-color: #F472B6;"></div>
+                                    <span>Wed</span>
+                                </div>
+                                <div class="bar-column">
+                                    <i class="fa-regular fa-face-smile-beam mood-icon" style="color: #2DD4BF;"></i>
+                                    <div class="bar" style="height: 50%; background-color: #2DD4BF;"></div>
+                                    <span>Thu</span>
+                                </div>
+                                <div class="bar-column">
+                                    <i class="fa-regular fa-face-frown-open mood-icon" style="color: #FB7185;"></i>
+                                    <div class="bar" style="height: 70%; background-color: #FB7185;"></div>
+                                    <span>Fri</span>
+                                </div>
+                                <div class="bar-column empty">
+                                    <div class="bar" style="height: 20%; background-color: #E2E8F0;"></div>
+                                    <span>Sat</span>
+                                </div>
+                                <div class="bar-column empty">
+                                    <div class="bar" style="height: 40%; background-color: #E2E8F0;"></div>
+                                    <span>Sun</span>
+                                </div>
+                            </div>
+                            <div class="trend-insight">
+                                <i class="fa-solid fa-triangle-exclamation insight-icon"></i>
+                                <p>Your mood this week suggests increased stress related to your future.</p>
+                            </div>
+
+                            <hr class="divider">
+
+                            <div class="recommended-section">
+                                <span class="badge-pill pink">Based on mood log</span>
+                                <h4 class="pink-text">Recommended for You</h4>
+                                
+                                <div class="therapist-profile">
+                                    <img src="assets/therapist.png" alt="Mukund Tyagi" class="therapist-img">
+                                    <h5>Mukund Tyagi</h5>
+                                    <p>(Student Wellbeing Therapist)</p>
+                                    <div class="rating">
+                                        <i class="fa-solid fa-star"></i> 4.9 <span>(120+ Sessions)</span>
+                                    </div>
+                                </div>
+
+                                <button class="book-session-btn">Book a Therapy Session <i class="fa-solid fa-arrow-right"></i></button>
+                            </div>
+                        </section>
+
+                        <!-- Skills Progress Section -->
+                        <section class="skills-progress card">
+                            <h3 class="section-title"><i class="fa-solid fa-chart-bar" style="color: #0D9488; margin-right: 8px;"></i> Skills Progress</h3>
+                            
+                            <div class="skill-row">
+                                <div class="skill-icon purple-bg"><i class="fa-solid fa-calculator"></i></div>
+                                <div class="skill-info">
+                                    <div class="skill-header">
+                                        <span>Math Problem Solving</span>
+                                        <span class="skill-percent">80%</span>
+                                    </div>
+                                    <div class="skill-bar-bg">
+                                        <div class="skill-bar-fill" style="width: 80%; background-color: #0D9488;"></div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="skill-row">
+                                <div class="skill-icon orange-bg"><i class="fa-solid fa-flask"></i></div>
+                                <div class="skill-info">
+                                    <div class="skill-header">
+                                        <span>Science Concepts</span>
+                                        <span class="skill-percent">70%</span>
+                                    </div>
+                                    <div class="skill-bar-bg">
+                                        <div class="skill-bar-fill" style="width: 70%; background-color: #0D9488;"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+</html>
